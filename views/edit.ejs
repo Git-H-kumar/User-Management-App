@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css"> 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>  
+</head>
+<body>
+    <div class="min-h-screen w-full bg-zinc-900 text-white p-10">
+        <h1 class="text-3xl tracking-tighter mb-5">Update user</h1>
+        
+        <form class="flex flex-col " action="/update/<%=user._id%>" method="post">
+
+            <input class="py-2 border-1 border-zinc-800 px-5 bg-zinc-800 rounded outline-none mb-2" type="text" placeholder="name" name="name" value="<%= user.name%>">
+            <input class="py-2 border-1 border-zinc-800 px-5 bg-zinc-800 rounded outline-none mb-2" type="email" placeholder="email" name="email" value="<%= user.email%>">
+            <input class="py-2 border-1 border-zinc-800 px-5 bg-zinc-800 rounded outline-none mb-5 " type="text" placeholder="image url" name="image" value="<%= user.image%>" >
+            <input class="py-2 px-5 bg-yellow-500 rounded-lg active:scale-95 w-fit text-xl tracking-tighter " type="submit" value="update user">
+        </form>
+
+        <div class=" btn mt-5 w-fit">
+            <a href="/read"><button class="bg-zinc-500 text-xl py-2 px-6 rounded-lg active:scale-95 tracking-tighter">Read user</button></a>
+        </div>
+    </div>
+
+    
+</body>
+</html>
